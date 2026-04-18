@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Rewards Easily</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #fff;
+      text-align: center;
+      padding: 40px;
+    }
+    .box {
+      max-width: 400px;
+      margin: auto;
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    h1 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 14px;
+      color: #cbd5f5;
+    }
+    .btn {
+      display: block;
+      background: #22c55e;
+      color: #000;
+      padding: 12px;
+      margin-top: 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #16a34a;
+    }
+    .note {
+      font-size: 12px;
+      margin-top: 15px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h1>🎁 Unlock Your Reward</h1>
+  <p>Complete a simple task to unlock your reward. It only takes 1-2 minutes.</p>
+
+  <!-- Replace YOUR_CPA_LINK -->
+  <a href="YOUR_CPA_LINK" class="btn">Continue</a>
+
+  <div class="note">
+    * Offer availability may vary by country.<br>
+    * No spam. 100% secure process.
+  </div>
+</div>
+
+</body>
+</html>
